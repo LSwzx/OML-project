@@ -3,7 +3,7 @@
 ## WPF-Minecraft-Skin-Viewer
 
 - Source: https://github.com/mokkignomov-design/WPF-Minecraft-Skin-Viewer
-- File used: `TestSolution/SkinView.cs` (copied to `OML.Desktop/Controls/SkinView.cs`)
+- Files used: `TestSolution/SkinView.cs` and `TestSolution/ManagedSkinRenderer.cs`, integrated into `OML.Desktop/Controls/SkinView.cs` (the managed renderer was authored by GitHub Copilot for this PR)
 - License: MIT
 
 ```
